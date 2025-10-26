@@ -1,0 +1,226 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Wences & Kelly — We're Getting Married</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --cream:#FFF7F1;
+      --soft-pink:#F7DDE8;
+      --rose:#F2B8D8;
+      --accent:#C67A9E;
+      --muted:#6B5C5C;
+      --max-w:1000px;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0; font-family:Inter,system-ui,Arial,sans-serif; background:linear-gradient(180deg,var(--cream),#fff); color:var(--muted);
+      -webkit-font-smoothing:antialiased; -moz-osx-font-smoothing:grayscale;
+    }
+    .container{max-width:var(--max-w);margin:40px auto;padding:28px}
+    header{display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{display:flex;align-items:center;gap:14px}
+    .logo{width:64px;height:64px;border-radius:12px;background:linear-gradient(135deg,var(--soft-pink),var(--rose));display:flex;align-items:center;justify-content:center;color:white;font-family:Playfair Display,serif;font-weight:700;font-size:20px;box-shadow:0 6px 18px rgba(198,122,158,0.15)}
+    h1{font-family:Playfair Display,serif;margin:0;font-size:28px;color:#60384a}
+    p.lead{margin:6px 0 0;font-size:14px;opacity:0.95}
+
+    /* Hero */
+    .hero{background:linear-gradient(180deg, rgba(242,184,216,0.12), rgba(255,255,255,0)); border-radius:18px;padding:28px;margin:22px 0}
+    .hero-grid{display:grid;grid-template-columns:1fr 320px;gap:20px;align-items:center}
+    .hero-text h2{font-family:Playfair Display,serif;font-size:34px;margin:0 0 6px;color:#5b3342}
+    .date{display:inline-block;padding:8px 12px;border-radius:10px;background:rgba(198,122,158,0.08);font-weight:600}
+
+    /* Sections */
+    section{margin:28px 0;padding:22px;background:#fff;border-radius:14px;box-shadow:0 6px 18px rgba(99,69,80,0.04)}
+    .section-title{display:flex;align-items:center;gap:10px;margin-bottom:12px}
+    .section-title h3{margin:0;font-family:Playfair Display,serif;color:#5b3342}
+    .muted{color:#8b7777;font-size:14px}
+
+    /* Event details */
+    .event-grid{display:flex;flex-wrap:wrap;gap:20px}
+    .event-card{flex:1;min-width:220px;padding:16px;border-radius:10px;background:linear-gradient(180deg, #fff, var(--soft-pink));}
+    .event-card p{margin:6px 0}
+
+    /* RSVP */
+    form{display:flex;flex-direction:column;gap:10px}
+    input,textarea,select{padding:10px;border-radius:8px;border:1px solid rgba(99,69,80,0.08);font-size:14px}
+    button{background:var(--accent);color:white;padding:10px 14px;border-radius:10px;border:0;font-weight:600;cursor:pointer}
+    .note{font-size:13px;color:#7b6060}
+
+    /* Gallery */
+    .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+    .thumb{background:#f9eef2;border-radius:10px;min-height:90px;display:flex;align-items:center;justify-content:center;color:#a07a8b;font-weight:600}
+
+    footer{margin:26px 0;text-align:center;color:#98707b;font-size:13px}
+
+    @media(max-width:880px){
+      .hero-grid{grid-template-columns:1fr}
+      .gallery{grid-template-columns:repeat(2,1fr)}
+    }
+
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">W&amp;K</div>
+        <div>
+          <h1>Wences &amp; Kelly</h1>
+          <p class="lead">May 9, 2026 • The Elan Catering and Events</p>
+        </div>
+      </div>
+      <nav aria-label="quick links"><a href="#rsvp" class="muted">RSVP</a></nav>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="welcome">
+        <div class="hero-grid">
+          <div class="hero-text">
+            <h2 id="welcome">You're invited</h2>
+            <p class="muted">Join us as we celebrate — a warm ceremony and an evening of dinner, dancing, and joy.</p>
+            <div style="margin-top:12px">
+              <span class="date">May 9, 2026</span>
+              <div style="height:8px"></div>
+              <p class="muted">The Elan Catering and Events — address and directions below.</p>
+            </div>
+          </div>
+
+          <div style="padding:12px;border-radius:12px;background:linear-gradient(135deg,var(--soft-pink),#fff);box-shadow:0 6px 14px rgba(198,122,158,0.08)">
+            <p style="margin:0;font-weight:600;color:#6a3745">Save the date</p>
+            <p class="muted" style="margin:6px 0 0;font-size:14px">May 9, 2026 — more details and RSVP below.</p>
+          </div>
+        </div>
+      </section>
+
+      <section aria-labelledby="details">
+        <div class="section-title"><h3 id="details">Event Details</h3><span class="muted">What you need to know</span></div>
+        <div class="event-grid">
+          <div class="event-card">
+            <p style="font-weight:700">Ceremony</p>
+            <p class="muted">Time: <strong>[Add start time]</strong></p>
+            <p class="muted">Location: The Elan Catering and Events</p>
+            <p class="muted">Address: <em>[Add full address]</em></p>
+          </div>
+
+          <div class="event-card">
+            <p style="font-weight:700">Reception</p>
+            <p class="muted">Dinner and dancing to follow at the same venue.</p>
+            <p class="muted">Dress code: Semi-formal / cocktail</p>
+          </div>
+
+          <div class="event-card">
+            <p style="font-weight:700">Accommodations &amp; Transport</p>
+            <p class="muted">Nearby hotels and parking details — <em>add info here</em>.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="rsvp" aria-labelledby="rsvpTitle">
+        <div class="section-title"><h3 id="rsvpTitle">RSVP</h3><span class="muted">Let us know if you can make it</span></div>
+
+        <form id="rsvpForm">
+          <input type="text" id="name" placeholder="Your full name" required />
+          <input type="email" id="email" placeholder="Your email" required />
+          <select id="attending">
+            <option value="yes">Yes — will attend</option>
+            <option value="no">No — sending love</option>
+            <option value="maybe">Maybe</option>
+          </select>
+          <textarea id="notes" rows="3" placeholder="Dietary notes or message (optional)"></textarea>
+          <button type="submit">Send RSVP</button>
+          <p class="note">This demo collects RSVPs locally. When you're ready to connect to email or a backend, replace the submit handler in the script.</p>
+        </form>
+        <div id="rsvpStatus" style="display:none;margin-top:10px;padding:12px;border-radius:8px;background:linear-gradient(180deg,#fff,#f7eef2)"></div>
+      </section>
+
+      <section aria-labelledby="registry">
+        <div class="section-title"><h3 id="registry">Registry</h3><span class="muted">Gifts (optional)</span></div>
+        <p class="muted">Thank you for wanting to celebrate with us — below are links to our registry. Replace the placeholders with your actual registry URLs.</p>
+        <ul>
+          <li><a href="#" id="reg1">Registry — Store 1 (replace link)</a></li>
+          <li><a href="#" id="reg2">Registry — Store 2 (replace link)</a></li>
+        </ul>
+      </section>
+
+      <section aria-labelledby="gallery">
+        <div class="section-title"><h3 id="gallery">Gallery</h3><span class="muted">Engagement photos &amp; memories</span></div>
+        <div class="gallery" id="galleryGrid">
+          <div class="thumb">Add photo</div>
+          <div class="thumb">Add photo</div>
+          <div class="thumb">Add photo</div>
+          <div class="thumb">Add photo</div>
+          <div class="thumb">Add photo</div>
+          <div class="thumb">Add photo</div>
+        </div>
+        <p class="note" style="margin-top:10px">To replace thumbnails with your photos: drop images into the <code>img</code> tags in the gallery or update the JavaScript `galleryImages` array.</p>
+      </section>
+
+    </main>
+
+    <footer>
+      <p>With love, Wences &amp; Kelly • May 9, 2026</p>
+    </footer>
+  </div>
+
+  <script>
+    // Simple local RSVP store + mailto fallback
+    const form = document.getElementById('rsvpForm');
+    const status = document.getElementById('rsvpStatus');
+    form.addEventListener('submit', e => {
+      e.preventDefault();
+      const name = document.getElementById('name').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const attending = document.getElementById('attending').value;
+      const notes = document.getElementById('notes').value.trim();
+
+      const entry = {name,email,attending,notes,date:(new Date()).toISOString()};
+      const saved = JSON.parse(localStorage.getItem('wkrsvp')||'[]');
+      saved.push(entry);
+      localStorage.setItem('wkrsvp', JSON.stringify(saved));
+
+      status.style.display='block';
+      status.innerHTML = `<strong>Thanks, ${name || 'friend'}!</strong> Your response is saved locally in your browser. <br><br>Preview: <em>${attending}</em> ${notes?('<br>Note: '+notes):''}`;
+
+      // mailto fallback (opens user's email client) - optional
+      const subject = encodeURIComponent('RSVP — Wences & Kelly');
+      const body = encodeURIComponent(`Name: ${name}\nEmail: ${email}\nAttending: ${attending}\nNotes: ${notes}`);
+      const mailto = `mailto:?subject=${subject}&body=${body}`;
+      // Uncomment the next line if you want to open the mail client on submit
+      // window.location.href = mailto;
+
+      form.reset();
+    });
+
+    // Gallery helper (replace with your images)
+    const galleryImages = []; // e.g. ['photos/eng1.jpg','photos/eng2.jpg']
+    const grid = document.getElementById('galleryGrid');
+    if(galleryImages.length){
+      grid.innerHTML = '';
+      galleryImages.forEach(src => {
+        const d = document.createElement('div');
+        d.className='thumb';
+        const img = document.createElement('img');
+        img.src=src; img.alt='photo'; img.style.width='100%'; img.style.height='100%'; img.style.objectFit='cover'; img.style.borderRadius='8px';
+        d.appendChild(img); grid.appendChild(d);
+      });
+    }
+
+    // Quick copy of RSVP data as CSV (for you)
+    function downloadRSVP(){
+      const data = JSON.parse(localStorage.getItem('wkrsvp')||'[]');
+      if(!data.length){alert('No RSVPs saved locally yet.');return}
+      const csv = ['Name,Email,Attending,Notes,Date', ...data.map(r=>`"${r.name}","${r.email}","${r.attending}","${r.notes}","${r.date}"`)].join('\n');
+      const blob = new Blob([csv],{type:'text/csv'});
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a'); a.href=url; a.download='rsvps.csv'; a.click(); URL.revokeObjectURL(url);
+    }
+
+    // Expose helper for editing from console
+    window._weddingHelpers = {downloadRSVP};
+  </script>
+
+</body>
+</html>
